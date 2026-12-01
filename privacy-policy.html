@@ -101,8 +101,7 @@
     <h2>4. Permissions Used</h2>
     <ul>
       <li><strong>Microphone (<code>RECORD_AUDIO</code>) &amp; Foreground Service (<code>FOREGROUND_SERVICE_MICROPHONE</code>):</strong> Required to listen for claps or whistles in real time while the finder is enabled.</li>
-      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>) &amp; Full-Screen Intent (<code>USE_FULL_SCREEN_INTENT</code>):</strong> Used to display the active listening status notification and trigger the full-screen alert when your phone is found.</li>
-      <li><strong>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Optional permission to ensure the alert screen can appear promptly over other apps.</li>
+      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Used to show when the finder is listening and to show detection alerts. You can stop an alert directly from its notification or tap the notification to open the alert screen.</li>
       <li><strong>Vibrate, Wake Lock &amp; Boot Completed:</strong> Used to vibrate during alerts, keep detection reliable, and resume an enabled finder after a restart where Android permits. On Android 14 and later, the app can show a notification so you can resume detection yourself.</li>
     </ul>
 
